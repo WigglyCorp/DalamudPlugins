@@ -5,7 +5,7 @@
         "Author": "WigglyMuffin, CryoTechnic",
         "DalamudApiLevel": 15,
         "Description": "Formerly Questionable.\n\nAutomates quests from accept to turn-in - main scenario, class and job, allied society and side quests.\n\nSmart navigation plans the route across zones using aetherytes, aethernet and transports, then walks you to each objective. Dialogue, interactions and turn-ins are handled for you.",
-        "DownloadCount": 17086,
+        "DownloadCount": 17092,
         "DownloadLinkInstall": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34/latest.zip",
         "DownloadLinkTesting": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.31.7/latest.zip",
         "DownloadLinkUpdate": "https://github.com/WigglyCorp/WigglyQuest/releases/download/v7.5.34/latest.zip",
